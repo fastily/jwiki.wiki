@@ -2,7 +2,7 @@
 
 You will need:
 * [JwikiExample.java](https://raw.githubusercontent.com/fastily/jwiki/gh-pages/JwikiExample.java)
-* [jwiki.jar](https://github.com/fastily/jwiki/releases/download/jwiki-v0.1-alpha/jwiki.jar)
+* [jwiki.jar](https://github.com/fastily/jwiki/releases/)
 
 ***
 
