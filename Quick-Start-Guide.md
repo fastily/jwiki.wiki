@@ -2,7 +2,7 @@
 
 You will need:
 * [JwikiExample.java](https://raw.githubusercontent.com/fastily/jwiki/gh-pages/JwikiExample.java)
-* [jwiki.jar](https://github.com/fastily/jwiki/releases/)
+* [jwiki-x.jar](https://github.com/fastily/jwiki/releases/) (substitute 'x' for the current version number)
 
 ***
 
@@ -22,11 +22,11 @@ public class JwikiExample
 ```
 To compile in command line, run
 
-`javac -cp jwiki.jar:. JwikiExample.java`
+`javac -cp jwiki-x.jar:. JwikiExample.java`
 
 Now, to run the program, do
 
-`java -cp jwiki.jar:. JwikiExample`
+`java -cp jwiki-x.jar:. JwikiExample`
 
 ***
-If you're using an IDE, simply add `jwiki.jar` to your classpath/buildpath and let the IDE take care of the rest for you.
+If you're using an IDE, simply add `jwiki-x.jar` to your classpath/buildpath and let the IDE take care of the rest for you.
