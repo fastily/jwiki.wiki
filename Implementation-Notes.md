@@ -1,0 +1,5 @@
+### No Throttle
+This should be implemented by the client if needed.  An internal, library-wide, global throttle will require additional concurrency to handle timing inside the library functions, introducing unnecessary overhead for clients who do not require a throttle.  If jwiki is used as the backbone for a bot/tool which implements concurrent functions itself, then there is potential for resource deadlocks or unnecessary waiting.  Fortunately, a throttle can easily be implemented in a jwiki client by using Java's builtin Thread.sleep() [method](https://docs.oracle.com/javase/8/docs/api/java/lang/Thread.html#sleep-long-). 
+
+### No True Asynchronous Network Functions
+This is out of scope for jwiki; my goal for jwiki is to provide a simple, friendly interface for bot and tool authors to use when interacting with a Wiki.  If you have special needs for whatever reason (e.g. UI, Android), then try making calls with jwiki in a new thread or with a thread/process that is not executing on the main call stack.
