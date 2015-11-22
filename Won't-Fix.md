@@ -1,4 +1,0 @@
-# Won't Fix/Implement
-
-## Throttle
-This should be implemented by the client if deemed necessary.  A global throttle within jwiki will require extra concurrency to deal with timing within the library functions which introduces unnecessary overhead for clients who don't need a throttle.  If jwiki is used as the backbone for a bot/tool which implements concurrent functions itself, then there is potential for resource deadlocks or excessive waiting.  Fortunately, a throttle can be implemented in a jwiki client by using Java's builtin Thread.sleep() [method](https://docs.oracle.com/javase/8/docs/api/java/lang/Thread.html#sleep-long-). 
