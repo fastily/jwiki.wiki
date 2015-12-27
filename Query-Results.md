@@ -64,7 +64,8 @@
 ### globalusage
 `/w/api.php?action=query&prop=globalusage&format=json&gulimit=3&titles=File%3ABlackberry2500px.JPG%7CFile%3ABayleaf3800ppx.JPG`
 
-```{
+```
+{
     "continue": {
         "gucontinue": "Bayleaf3800ppx.JPG|pamwiki|15475",
         "continue": "||"
