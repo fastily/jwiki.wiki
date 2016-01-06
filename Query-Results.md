@@ -1,6 +1,6 @@
 # Example Query Results
 
-### categorymembers
+### list=categorymembers
 `/w/api.php?action=query&list=categorymembers&format=json&cmtitle=Category%3ATest`
 
 ```
@@ -23,7 +23,7 @@
 }
 ```
 
-### revisions
+### prop=revisions
 `/w/api.php?action=query&prop=revisions&format=json&rvlimit=2&titles=Main%20Page`
 
 ```
@@ -61,7 +61,7 @@
 }
 ```
 
-### globalusage
+### prop=globalusage
 `/w/api.php?action=query&prop=globalusage&format=json&gulimit=3&titles=File%3ABlackberry2500px.JPG%7CFile%3ABayleaf3800ppx.JPG`
 
 ```
@@ -105,7 +105,7 @@
 }
 ```
 
-### ppprop (exists)
+### prop=pageprops (exists)
 `/w/api.php?action=query&prop=pageprops&format=json&ppprop=missing&titles=Blah%7CMain%20Page%7CTesting62348%7CYGTHSD`
 
 ```
@@ -139,7 +139,7 @@
 ```
 
 
-### categories
+### prop=categories
 `/w/api.php?action=query&prop=categories&format=json&cllimit=4&titles=Main%20page%7C35%7CWikipedia%3ASandbox`
 
 ```
@@ -188,7 +188,7 @@
 }
 ```
 
-### duplicatefiles
+### prop=duplicatefiles
 `/w/api.php?action=query&prop=duplicatefiles&format=json&titles=File%3AFastilyTest.svg%7CFile%3AFastilyTest.png`
 
 ```
@@ -218,7 +218,7 @@
 }
 ```
 
-### imagelinks
+### prop=images (imagelinks)
 `/w/api.php?action=query&prop=images&format=json&imlimit=3&titles=User%3AFastily%2FSandbox%2FPage%7CUser%3AFastily%2FSandbox%2FImageLinks`
 
 ```
@@ -260,7 +260,7 @@
 }
 ```
 
-### link
+### prop=links
 `/w/api.php?action=query&prop=links&format=json&pllimit=3&titles=User%3AFastily%2FSandbox%2FLink%7CUser%3AFastily%2FSandbox%2FLink%2F3`
 
 ```
@@ -300,7 +300,7 @@
 }
 ```
 
-### revision (content)
+### prop=revision (content)
 `/w/api.php?action=query&prop=revisions&format=json&rvprop=content&titles=User%3AFastily%2FSandbox%2FLink%7CUser%3AFastily%2FSandbox%2FLink%2F3`
 
 ```
@@ -337,7 +337,7 @@
 }
 ```
 
-### templates
+### prop=templates
 `/w/api.php?action=query&prop=templates&format=json&tllimit=3&titles=Sandbox%7CMain%20Page`
 
 ```
@@ -378,7 +378,7 @@
 ```
 
 
-### linkshere
+### prop=linkshere
 `/w/api.php?action=query&prop=linkshere&format=json&lhlimit=3&titles=User%3AFastily%2FSandbox%2FLink%2F1%7CUser%3AFastily%2FSandbox%2FLink%2F6`
 
 ```
@@ -422,7 +422,7 @@
 ```
 
 
-### transcludedin
+### prop=transcludedin
 `/w/api.php?action=query&prop=transcludedin&format=json&tiprop=title&tilimit=2&titles=Template%3AFastilyTest%7CUser%3AFastily%2FSandbox%2FT%2F1`
 
 ```
@@ -457,7 +457,7 @@
 }
 ```
 
-### categoryinfo
+### prop=categoryinfo
 `/w/api.php?action=query&prop=categoryinfo&format=json&titles=Category%3A35%7CCategory%3ATest%7CCategory%3A23U874`
 
 ```
@@ -498,7 +498,7 @@
 ```
 
 
-### imageinfo
+### prop=imageinfo
 `/w/api.php?action=query&prop=imageinfo&format=json&iiprop=canonicaltitle%7Curl%7Csize&titles=File%3AFastilyTest.png%7CFile%3AFastilyTest.svg%7CFile%3A239847.svg`
 
 ```
