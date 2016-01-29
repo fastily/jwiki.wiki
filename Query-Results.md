@@ -548,3 +548,33 @@
     }
 }
 ```
+
+
+### redirects=
+`/w/api.php?action=query&format=json&titles=The%20matrix%7CSandbox&redirects=`
+
+```
+{
+    "batchcomplete": "",
+    "query": {
+        "redirects": [
+            {
+                "from": "The matrix",
+                "to": "The Matrix"
+            }
+        ],
+        "pages": {
+            "1291991": {
+                "pageid": 1291991,
+                "ns": 0,
+                "title": "Sandbox"
+            },
+            "30007": {
+                "pageid": 30007,
+                "ns": 0,
+                "title": "The Matrix"
+            }
+        }
+    }
+}
+```
