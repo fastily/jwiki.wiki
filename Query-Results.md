@@ -1,5 +1,38 @@
 # Example Query Results
 
+### list=users
+`/w/api.php?action=query&list=users&format=json&usprop=groups&ususers=Fastily%7CFastilyClone`
+
+```
+{
+    "batchcomplete": "",
+    "query": {
+        "users": [
+            {
+                "userid": 14913,
+                "name": "Fastily",
+                "groups": [
+                    "sysop",
+                    "*",
+                    "user",
+                    "autoconfirmed",
+                    "patroller"
+                ]
+            },
+            {
+                "userid": 29880,
+                "name": "FastilyClone",
+                "groups": [
+                    "*",
+                    "user",
+                    "autoconfirmed",
+                    "patroller"
+                ]
+            }
+        ]
+    }
+}
+```
 ### list=categorymembers
 `/w/api.php?action=query&list=categorymembers&format=json&cmtitle=Category%3ATest`
 
