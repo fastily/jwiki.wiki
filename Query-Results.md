@@ -611,3 +611,54 @@
     }
 }
 ```
+
+
+### list=allimages
+`/w/api.php?action=query&format=json&list=allimages&aisort=timestamp&aiprop=timestamp%7Cuser%7Ccomment%7Curl&aiuser=Fastily&ailimit=3`
+
+```
+
+    "batchcomplete": "",
+    "continue": {
+        "aicontinue": "20090823190612|Flyingdutchman310ppx.png",
+        "continue": "-||"
+    },
+    "query": {
+        "allimages": [
+            {
+                "name": "Gibbs300px.PNG",
+                "timestamp": "2009-03-09T09:12:00Z",
+                "user": "Fastily",
+                "comment": "An image of [[Joshamee Gibbs]] from [[Pirates of the Caribbean: Dead Man's Chest]]\n\n(c) [[Disney]]\n\n==Fair use in [[Joshamee Gibbs]]==\n\n* This is a screenshot of [[Joshamee Gibbs]] from [[Pirates of the Caribbean: Dead Man's Chest]].\n* The screenshot is i",
+                "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Gibbs300px.PNG",
+                "descriptionurl": "https://en.wikipedia.org/wiki/File:Gibbs300px.PNG",
+                "descriptionshorturl": "https://en.wikipedia.org/w/index.php?curid=21885715",
+                "ns": 6,
+                "title": "File:Gibbs300px.PNG"
+            },
+            {
+                "name": "Alderaan250ppx.PNG",
+                "timestamp": "2009-04-11T04:53:59Z",
+                "user": "Fastily",
+                "comment": "Image of [[Alderaan]] as seen in the film, [[Star Wars Episode IV: A New Hope]].\n\n(c) [[Lucasfilm]]\n\n==Fair use in [[Alderaan]]==\n\n* This is a screenshot of Alderaan from [[Star Wars Episode IV: A New Hope]] shortly before destruction by the [[Death Star]",
+                "url": "https://upload.wikimedia.org/wikipedia/en/6/60/Alderaan250ppx.PNG",
+                "descriptionurl": "https://en.wikipedia.org/wiki/File:Alderaan250ppx.PNG",
+                "descriptionshorturl": "https://en.wikipedia.org/w/index.php?curid=22366868",
+                "ns": 6,
+                "title": "File:Alderaan250ppx.PNG"
+            },
+            {
+                "name": "Th\u00e9oden600ppx.png",
+                "timestamp": "2009-08-11T07:42:01Z",
+                "user": "Fastily",
+                "comment": "This is an image of [[Th\u00e9oden|King Th\u00e9oden]] as seen in the film by [[Peter Jackson]], [[The Lord of the Rings: The Return of the King]].\n\n(c) [[New Line Cinema]] and ''Wingnut Studios''\n\n==Fair Use in [[Th\u00e9oden]]==\n* This is a screenshot of [[Th\u00e9oden",
+                "url": "https://upload.wikimedia.org/wikipedia/en/3/3a/Th%C3%A9oden600ppx.png",
+                "descriptionurl": "https://en.wikipedia.org/wiki/File:Th%C3%A9oden600ppx.png",
+                "descriptionshorturl": "https://en.wikipedia.org/w/index.php?curid=23940532",
+                "ns": 6,
+                "title": "File:Th\u00e9oden600ppx.png"
+            }
+        ]
+    }
+}
+```
