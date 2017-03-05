@@ -17,3 +17,11 @@ boolean success = wiki.edit("Wikipedia:Sandbox", "Some test text", "Edit Summary
 if(success)
   System.out.println("Success!");
 ```
+
+## Get Page Author
+Gets the author of `Main page`
+```java
+Wiki wiki = new Wiki("en.wikipedia.org");
+String author = wiki.getRevisions("Main page", 1, true, null, null).get(0).user;
+System.out.println(author);
+```
