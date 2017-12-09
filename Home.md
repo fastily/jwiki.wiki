@@ -1,1 +1,1 @@
-Welcome to the jwiki wiki!
+jwiki wiki landing page
