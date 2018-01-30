@@ -1,5 +1,3 @@
-# Example Query Results
-
 ### list=users
 `/w/api.php?action=query&list=users&format=json&usprop=groups&ususers=Fastily%7CFastilyClone`
 

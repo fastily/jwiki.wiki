@@ -1,4 +1,3 @@
-## Examples
 ### Get Page Text
 ```java
 // Gets the text of the main page and prints it.
