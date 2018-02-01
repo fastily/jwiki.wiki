@@ -1,3 +1,5 @@
+So simple that even your grandma could do it! :)
+
 ### Get Page Text
 ```java
 // Gets the text of the main page and prints it.
@@ -51,6 +53,15 @@ ArrayList<String> l = wiki.getCategoriesOnPage("Main Page");
 System.out.println(l);
 ```
 
+### Get the links on a page
+```java
+// Gets all wiki-links on a page (GitHub) and prints them
+Wiki wiki = new Wiki("en.wikipedia.org");
+ArrayList<String> l = wiki.getLinksOnPage("GitHub");
+
+System.out.println(l);
+```
+
 ### Get links pointing to a page
 ```java
 // Gets all wiki-links pointing to the the Stack Overflow page and prints them
@@ -58,6 +69,15 @@ Wiki wiki = new Wiki("en.wikipedia.org");
 ArrayList<String> l = wiki.whatLinksHere("Stack Overflow");
 
 System.out.println(l);
+```
+
+### Check if one page exists
+```java
+// Check if a page (GitHub) exists and print true/false.
+Wiki wiki = new Wiki("en.wikipedia.org");
+boolean result = wiki.exists("GitHub");
+
+System.out.println(result);
 ```
 
 ### Check if multiple pages exist
@@ -74,4 +94,11 @@ System.out.println(l);
 // Gets the first paragraph of the Stack Overflow page and prints it.
 Wiki wiki = new Wiki("en.wikipedia.org");
 System.out.println(wiki.getTextExtract("Stack Overflow"));
+```
+
+### Get 5 random articles
+```java
+// Gets 5 random articles (main namespace) on Wikipedia and print the result.
+Wiki wiki = new Wiki("en.wikipedia.org");
+System.out.println(wiki.getRandomPages(5, NS.MAIN));
 ```
