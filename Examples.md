@@ -1,21 +1,8 @@
-To use these examples, create `JwikiExample.java`
 
-```java
-import fastily.jwiki.core.*;
-import fastily.jwiki.dwrap.*;
-
-public class JwikiExample
-{
-	public static void main(String[] args)
-	{
-		Wiki wiki = new Wiki("en.wikipedia.org");
-		
-		// EXAMPLE CODE GOES HERE
-	}
-}
-```
-
-and replace  `// EXAMPLE CODE GOES HERE` with an example from below.  Don't forget to [download the jwiki jar](https://bintray.com/fastily/maven/jwiki) and include it in your classpath.
+## GETTING STARTED
+1. Clone the [jwiki starter pack](https://github.com/fastily/jwiki-starter) with `git clone https://github.com/fastily/jwiki-starter.git`
+2. Make changes to `JwikiExample.java` under `src/main/java/jwikistarter/`
+3. Have fun!
 
 ## CONTENTS
 - [ACTIONS (changes Wiki content)](#actions)
@@ -51,7 +38,7 @@ System.out.println(wiki.getPageText("Main Page"));
 ### Get Page Author
 ```java
 // Gets the author of the Main Page and prints it
-System.out.println(wiki.getPageCreator("Main page"));
+System.out.println(wiki.getPageCreator("Main Page"));
 ```
 
 ### Get categories of a page
