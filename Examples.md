@@ -1,12 +1,12 @@
 
 ## GETTING STARTED
-1. Clone the [jwiki starter pack](https://github.com/fastily/jwiki-starter) with `git clone https://github.com/fastily/jwiki-starter.git`
+1. Clone the [starter pack](https://github.com/fastily/jwiki-starter) with `git clone https://github.com/fastily/jwiki-starter.git`
 2. Make changes to `JwikiExample.java` under `src/main/java/jwikistarter/`
-3. Have fun!
+3. Run your code with `./gradlew run`
 
 ## CONTENTS
-- [ACTIONS (changes Wiki content)](#actions)
-- [QUERIES (reads Wiki data)](#queries)
+- [ACTIONS (change Wiki content)](#actions)
+- [QUERIES (read Wiki content)](#queries)
 
 ## ACTIONS
 ### Login
