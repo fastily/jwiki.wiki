@@ -1,4 +1,3 @@
-
 ## GETTING STARTED
 1. Clone the [starter pack](https://github.com/fastily/jwiki-starter) with `git clone https://github.com/fastily/jwiki-starter.git`
 2. Make changes to `JwikiExample.java` under `src/main/java/jwikistarter/`
